@@ -1,0 +1,12 @@
+name: Mera Pehla Jadoo
+on: [push] # Trigger: Jab bhi tum kuch push karo
+
+jobs:
+  test-job:
+    runs-on: ubuntu-latest # GitHub humein muft mein ek server de raha hai chalne ke liye
+    steps:
+      - name: Code Nikalo
+        uses: actions/checkout@v3
+
+      - name: Robot Bolay Ga
+        run: echo "Hello Bhai! Main ne khud-ba-khud kaam shuru kar diya hai!"
